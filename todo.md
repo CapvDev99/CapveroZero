@@ -209,3 +209,12 @@
 - [x] Problem: SVG-Attribute unterstützen keine CSS-Variablen (`hsl(var(--primary))`)
 - [x] Lösung: Direkte Hex-Farben (#3b82f6, #10b981, #f59e0b, #8b5cf6)
 - [ ] 3-Jahres-Finanzprognose Charts müssen noch getestet werden
+
+
+## GitHub-Push (30.11.2025 - 19:40)
+- [x] GitHub CLI Auth-Status geprüft (CapvDev99 eingeloggt)
+- [x] Git-Repository bereits initialisiert (Branch: main)
+- [x] .gitignore korrekt konfiguriert
+- [x] GitHub-Remote hinzugefügt (https://github.com/CapvDev99/CapveroZero.git)
+- [x] Code erfolgreich gepusht (511 objects, 2.01 MB)
+- [x] Repository-URL: https://github.com/CapvDev99/CapveroZero
